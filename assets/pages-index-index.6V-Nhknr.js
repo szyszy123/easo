@@ -1,1 +1,0 @@
-import{_ as s,r as o,c as a,o as n,i as e}from"./index-C9oBy92N.js";const r=s({onLoad(){o({url:"/pages/h5_html/h5_home/index"})}},[["render",function(s,o,r,t,c,d){const i=e;return n(),a(i,{class:"gong"})}]]);export{r as default};
